@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  color: #222;
+  background: #fff;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2b2b2b;
+  color: #fff;
+  padding: 0 26px;
+  height: 29px;
+  font-size: 10px;
+}
+
+.logo {
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  gap: 14px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 26px;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 360px;
+}
+
+.hero-text h1 {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.hero-text p {
+  font-size: 11px;
+  margin-bottom: 16px;
+}
+
+.btn {
+  display: inline-block;
+  background: #007bff;
+  color: #fff;
+  font-size: 9px;
+  padding: 7px 10px;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #0062cc;
+}
+
+.hero-image {
+  flex: 0 0 280px;
+  max-width: 280px;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ---------- Features ---------- */
+.features {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background: #f8f8f8;
+  padding: 24px 26px;
+  text-align: center;
+}
+
+.feature {
+  flex: 1;
+}
+
+.feature h2 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.feature p {
+  font-size: 8.5px;
+  color: #444;
+}
+
+/* ---------- Testimonials ---------- */
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 24px 26px 28px;
+}
+
+.testimonials h2 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+blockquote {
+  margin-bottom: 10px;
+}
+
+blockquote p {
+  font-size: 10.5px;
+  font-style: italic;
+}
+
+blockquote cite {
+  display: block;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  margin-top: 3px;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2b2b2b;
+  color: #fff;
+  padding: 0 26px;
+  height: 31px;
+  font-size: 8px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-image {
+    flex: none;
+    width: 100%;
+  }
+
+  .features {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .footer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    height: auto;
+    padding: 10px 26px;
+  }
+}
